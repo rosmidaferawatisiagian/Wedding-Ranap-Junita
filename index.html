@@ -823,8 +823,6 @@
           <option value="Tidak hadir">Maaf, belum bisa hadir</option>
           <option value="Masih ragu">Masih ragu</option>
         </select>
-        <label for="r-jumlah">Jumlah Tamu</label>
-        <input id="r-jumlah" type="number" min="1" value="1" />
         <label for="r-ucapan">Ucapan &amp; Doa</label>
         <textarea
           id="r-ucapan"
@@ -971,7 +969,6 @@
       function kirimRSVP() {
         var nama = document.getElementById("r-nama").value || "-";
         var hadir = document.getElementById("r-hadir").value;
-        var jumlah = document.getElementById("r-jumlah").value || "1";
         var ucapan = document.getElementById("r-ucapan").value || "-";
         var teks =
           "Halo, saya ingin konfirmasi kehadiran:%0A%0A" +
@@ -980,9 +977,6 @@
           "%0A" +
           "Konfirmasi: " +
           hadir +
-          "%0A" +
-          "Jumlah tamu: " +
-          jumlah +
           "%0A" +
           "Ucapan: " +
           ucapan;
